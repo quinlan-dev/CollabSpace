@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+
+# separate project living in this folder, has its own repo
+neural-sentiment-analyzer/
