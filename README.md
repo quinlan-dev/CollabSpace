@@ -59,10 +59,6 @@ npm test
 
 Runs the operational transformation suite, including a 2000-case fuzzer that checks concurrent edits converge to identical text from both sides.
 
-## Deploying for free
-
-See [LAUNCH_GUIDE.md](LAUNCH_GUIDE.md) for a walkthrough of launching this publicly at zero cost and linking it from a portfolio site.
-
 ## License
 
 MIT
